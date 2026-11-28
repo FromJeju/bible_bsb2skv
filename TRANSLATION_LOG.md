@@ -554,3 +554,7 @@
 ### 2026-11-29: DEU 6:4·JOB 42:5 교정 및 신약 '예수께서' → '예수님께서' 통일
 - 대상: `DEU 6:4`, `JOB 42:5`, 신약 `예수께서` → `예수님께서` (33건)
 - 검증 및 산출물: `python3 scripts/build_and_validate.py --all --combined` 통과 (`output/json/`, `output/xml/` 재빌드 완료)
+
+### 2026-11-29: 사무엘하 7:22·누가복음 23:42 최종 2곳 다듬기 및 통합 재빌드
+- 대상: `2SA 7:22` (`주와` / `주 외에는` → `주님과` / `주님 외에는`), `LUK 23:42` (`당신의 나라` → `주님의 나라`)
+- 검증 및 산출물: `python3 scripts/build_and_validate.py --all --combined` 통과 (`output/json/`, `output/xml/` 재빌드 완료)
