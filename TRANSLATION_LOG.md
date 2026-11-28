@@ -550,3 +550,7 @@
 ### 2026-11-29: 창세기·시편·전도서 7곳 최종 문체 다듬기 및 통합 재빌드
 - 대상: `GEN 9:26`, `PSA 33:12, 66:7, 105:26, 105:42, 111:4`, `ECC 4:2` (단어 중복·`그분께서 그분의` 중복·기원문 어미 교정)
 - 검증 및 산출물: `python3 scripts/build_and_validate.py --all --combined` 통과 (`output/json/`, `output/xml/` 재빌드 완료)
+
+### 2026-11-29: DEU 6:4·JOB 42:5 교정 및 신약 '예수께서' → '예수님께서' 통일
+- 대상: `DEU 6:4`, `JOB 42:5`, 신약 `예수께서` → `예수님께서` (33건)
+- 검증 및 산출물: `python3 scripts/build_and_validate.py --all --combined` 통과 (`output/json/`, `output/xml/` 재빌드 완료)
