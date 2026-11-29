@@ -6,7 +6,7 @@
 
 <kbd>✅ 66권 · 1,189장 · 31,086절 완역</kbd> · <kbd>📘 원문: BSB (Public Domain)</kbd> · <kbd>📦 포맷: JSON & XML</kbd> · <kbd>⚖️ 본문: CC BY-NC-ND 4.0</kbd> · <kbd>💻 코드: MIT</kbd>
 
-[⌨️ 성경 타자 체험 (saegim.fromjeju.com)](https://saegim.fromjeju.com) · [✨ 핵심 원칙](#-핵심-원칙) · [📊 번역 현황](#-번역-현황) · [📦 산출물 및 검증](#-산출물-및-검증) · [📚 문서 안내](#-문서-안내) · [🗂️ 저장소 구조](#️-저장소-구조) · [⚖️ 라이선스](#️-라이선스)
+[🇺🇸 English](./README.en.md) · [⌨️ 성경 타자 체험 (saegim.fromjeju.com)](https://saegim.fromjeju.com) · [✨ 핵심 원칙](#-핵심-원칙) · [📊 번역 현황](#-번역-현황) · [📦 산출물 및 검증](#-산출물-및-검증) · [📚 문서 안내](#-문서-안내) · [🗂️ 저장소 구조](#️-저장소-구조) · [⚖️ 라이선스](#️-라이선스)
 
 </div>
 
