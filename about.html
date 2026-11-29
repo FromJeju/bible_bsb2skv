@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>소개 — 새김역 성경 (SKV) | Saegim Korean Version</title>
-  <meta name="description" content="새김역 성경(SKV, Saegim Korean Version)의 번역 원칙, BSB 원문 출처, 66권 완역 현황 및 라이선스 안내 페이지입니다." />
+  <title>소개 — 새김역 성경 (SKV) | About Saegim Korean Version</title>
+  <meta name="description" content="새김역 성경(SKV, Saegim Korean Version)의 번역 원칙, BSB 원문 출처, 66권 완역 현황 및 라이선스 안내 페이지입니다. Independent Korean Bible translation based on the Berean Standard Bible (BSB)." />
   <meta name="keywords" content="새김역 성경, SKV, Saegim Korean Version, Standard Korean Version, Steady Korean Version, 성경 번역, BSB, Berean Standard Bible" />
   <meta name="author" content="새김역 성경 (SKV) Contributors" />
   <meta name="robots" content="index, follow" />
@@ -12,10 +12,10 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ko_KR" />
   <meta property="og:site_name" content="새김역 성경 (SKV)" />
-  <meta property="og:title" content="소개 — 새김역 성경 (SKV)" />
+  <meta property="og:title" content="소개 — 새김역 성경 (SKV) | About Saegim Korean Version" />
   <meta property="og:description" content="Berean Standard Bible(BSB) 기반 독자 한국어 번역 성경 66권의 원칙과 라이선스를 안내합니다." />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="소개 — 새김역 성경 (SKV)" />
+  <meta name="twitter:title" content="소개 — 새김역 성경 (SKV) | About Saegim Korean Version" />
   <meta name="twitter:description" content="Berean Standard Bible(BSB) 기반 독자 한국어 번역 성경 66권의 원칙과 라이선스를 안내합니다." />
   <style>
     :root {
@@ -292,51 +292,79 @@
 
     footer a { text-decoration: none; }
 
+    [data-lang-view="en"] .lang-ko { display: none; }
+    [data-lang-view="ko"] .lang-en { display: none; }
+
     @media (max-width: 640px) {
       .stats-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
-<body>
+<body data-lang-view="ko">
   <header class="topbar">
     <a class="brand" href="./index.html">
-      <span>📖 새김역 성경</span>
+      <span class="lang-ko">📖 새김역 성경</span>
+      <span class="lang-en">📖 Saegim Korean Version</span>
       <span class="brand-badge">SKV</span>
     </a>
 
     <div class="controls">
-      <a class="ctrl-btn" href="./index.html">📖 성경 읽기</a>
-      <a class="promo-cta" href="https://saegim.fromjeju.com" target="_blank" rel="noopener">⌨️ 성경 타자</a>
+      <a class="ctrl-btn" href="./index.html">
+        <span class="lang-ko">📖 성경 읽기</span>
+        <span class="lang-en">📖 Read Bible</span>
+      </a>
+      <a class="promo-cta" href="https://saegim.fromjeju.com" target="_blank" rel="noopener">
+        <span class="lang-ko">⌨️ 성경 타자</span>
+        <span class="lang-en">⌨️ Bible Typing</span>
+      </a>
+      <button class="ctrl-btn" id="langBtn" title="Switch Language">🌐 English</button>
       <button class="ctrl-btn" id="themeBtn" title="테마 전환">☀️ 밝게</button>
     </div>
   </header>
 
   <main class="container">
     <section class="hero">
-      <h1>새김역 성경 (SKV)</h1>
-      <p class="hero-sub">
+      <h1 class="lang-ko">새김역 성경 (SKV)</h1>
+      <h1 class="lang-en">Saegim Korean Version (SKV)</h1>
+      <p class="hero-sub lang-ko">
         <strong>Saegim Korean Version</strong> · 별칭: Standard Korean Version · Steady Korean Version
       </p>
-      <div class="pill-row">
+      <p class="hero-sub lang-en">
+        <strong>새김역 성경</strong> · Also known as Standard Korean Version · Steady Korean Version
+      </p>
+      <div class="pill-row lang-ko">
         <span class="pill">✅ 66권 · 1,189장 · 31,086절 완역</span>
         <span class="pill">📘 원문: BSB (Public Domain)</span>
         <span class="pill">⚖️ 본문 CC BY-NC-ND 4.0 · 코드 MIT</span>
       </div>
+      <div class="pill-row lang-en">
+        <span class="pill">✅ Complete 66 Books · 1,189 Chapters · 31,086 Verses</span>
+        <span class="pill">📘 Source: BSB (Public Domain)</span>
+        <span class="pill">⚖️ Text: CC BY-NC-ND 4.0 · Code: MIT</span>
+      </div>
     </section>
 
     <section class="card">
-      <h2>✨ 번역 원칙과 특징</h2>
-      <ul>
+      <h2 class="lang-ko">✨ 번역 원칙과 특징</h2>
+      <h2 class="lang-en">✨ Translation Principles &amp; Highlights</h2>
+      <ul class="lang-ko">
         <li><strong>독자 번역 (Clean-room Translation)</strong>: 기존 한국어 성경 번역본을 열람·참고·대조하지 않고, 퍼블릭 도메인 영문 원문인 <a href="https://berean.bible/" target="_blank" rel="noopener">Berean Standard Bible (BSB)</a>과 원어(Strong's / Interlinear) 정보만을 근거로 새롭게 번역했습니다.</li>
         <li><strong>현대적이고 명료한 한국어</strong>: 고어체 종결어미(<code>~지어다</code>, <code>~하노라</code>, <code>~소서</code> 등)를 배제하고 중학생 수준에서도 자연스럽게 읽히는 현대 한국어 문체로 다듬었습니다.</li>
         <li><strong>일관된 용어집과 고위험 구절 분석</strong>: 핵심 신학 용어 대조표(<code>glossary.csv</code>)를 기준으로 자동 검증을 수행하고, 기존 번역 기억의 영향을 받기 쉬운 구절(<code>HR001</code>–<code>HR016</code>)은 별도 구조 분석을 거쳐 번역했습니다.</li>
         <li><strong>원문 출처 및 명칭 준수</strong>: BSB 원저작자의 <a href="https://berean.bible/terms.htm" target="_blank" rel="noopener">이용 약관</a>에 따라 파생 번역본 제목에는 공식 <code>Berean</code> 명칭을 사용하지 않습니다.</li>
       </ul>
+      <ul class="lang-en">
+        <li><strong>Clean-room Translation</strong>: Translated independently from the public-domain <a href="https://berean.bible/" target="_blank" rel="noopener">Berean Standard Bible (BSB)</a> and original-language lexical data (Strong's / Interlinear) without consulting or copying existing Korean Bible translations.</li>
+        <li><strong>Clear, Modern Korean</strong>: Written in natural contemporary Korean accessible to middle-school readers, avoiding archaic verb endings and overly literal translationese.</li>
+        <li><strong>Consistent Glossary &amp; High-Risk Verse Review</strong>: Validated against a standardized theological glossary (<code>glossary.csv</code>), with structural pre-analysis for high-risk passages (<code>HR001</code>–<code>HR016</code>) to prevent translation memory contamination.</li>
+        <li><strong>Source Attribution &amp; Naming Compliance</strong>: In accordance with the <a href="https://berean.bible/terms.htm" target="_blank" rel="noopener">BSB Terms of Use</a>, this derivative translation does not use the official <code>Berean</code> name in its title.</li>
+      </ul>
     </section>
 
     <section class="card">
-      <h2>📊 완역 현황</h2>
-      <div class="stats-grid">
+      <h2 class="lang-ko">📊 완역 현황</h2>
+      <h2 class="lang-en">📊 Translation Coverage</h2>
+      <div class="stats-grid lang-ko">
         <div class="stat-box">
           <div class="stat-label">📜 구약 성경 (GEN–MAL)</div>
           <div class="stat-val">39권</div>
@@ -353,51 +381,107 @@
           <div class="stat-sub">1,189장 · 31,086절</div>
         </div>
       </div>
+      <div class="stats-grid lang-en">
+        <div class="stat-box">
+          <div class="stat-label">📜 Old Testament (GEN–MAL)</div>
+          <div class="stat-val">39 Books</div>
+          <div class="stat-sub">929 Chapters · 23,145 Verses</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">✝️ New Testament (MAT–REV)</div>
+          <div class="stat-val">27 Books</div>
+          <div class="stat-sub">260 Chapters · 7,941 Verses</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">📖 Total Corpus</div>
+          <div class="stat-val">66 Books</div>
+          <div class="stat-sub">1,189 Chapters · 31,086 Verses</div>
+        </div>
+      </div>
     </section>
 
     <section class="promo-box">
-      <div>
+      <div class="lang-ko">
         <h2>⌨️ 새김 성경 타자 체험</h2>
         <p>읽기만 하지 말고 새김역 성경 본문을 한 절씩 직접 타이핑하며 말씀을 마음에 새겨 보세요.</p>
       </div>
-      <a class="btn-primary" href="https://saegim.fromjeju.com" target="_blank" rel="noopener">성경 타자 바로가기 →</a>
+      <div class="lang-en">
+        <h2>⌨️ Try Saegim Bible Typing</h2>
+        <p>Practice typing the Saegim Korean Version verse by verse and engrave Scripture on your heart.</p>
+      </div>
+      <a class="btn-primary" href="https://saegim.fromjeju.com" target="_blank" rel="noopener">
+        <span class="lang-ko">성경 타자 바로가기 →</span>
+        <span class="lang-en">Launch Bible Typing →</span>
+      </a>
     </section>
 
     <section class="card">
-      <h2>⚖️ 오픈 데이터 및 라이선스</h2>
-      <ul>
+      <h2 class="lang-ko">⚖️ 오픈 데이터 및 라이선스</h2>
+      <h2 class="lang-en">⚖️ Open Data &amp; Licensing</h2>
+      <ul class="lang-ko">
         <li><strong>성경 번역 본문 및 데이터</strong> (<code>output/</code>, <code>analysis/</code>, <code>glossary.csv</code> 등): <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ko" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> (저작자표시 · 비영리 · 변경금지)</li>
         <li><strong>파싱·변환·검증 소스 코드 및 웹페이지</strong> (<code>scripts/</code> 등): <a href="https://opensource.org/license/mit" target="_blank" rel="noopener">MIT License</a></li>
         <li><strong>원문 데이터</strong>: 전체 66권 JSON 및 XML 파일은 <a href="https://github.com/FromJeju/bible_bsb2skv" target="_blank" rel="noopener">GitHub 저장소</a>에서 확인하실 수 있습니다.</li>
       </ul>
+      <ul class="lang-en">
+        <li><strong>Translated Bible Text &amp; Data</strong> (<code>output/</code>, <code>analysis/</code>, <code>glossary.csv</code>, etc.): <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.en" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> (Attribution-NonCommercial-NoDerivatives)</li>
+        <li><strong>Source Code, Scripts &amp; Web Pages</strong> (<code>scripts/</code>, etc.): <a href="https://opensource.org/license/mit" target="_blank" rel="noopener">MIT License</a></li>
+        <li><strong>Open Data Access</strong>: Full 66-book JSON and XML files are available in the <a href="https://github.com/FromJeju/bible_bsb2skv" target="_blank" rel="noopener">GitHub Repository</a>.</li>
+      </ul>
     </section>
 
     <footer>
-      <span>원문: Berean Standard Bible (Public Domain) · 본문 라이선스: CC BY-NC-ND 4.0</span>
+      <span class="lang-ko">원문: Berean Standard Bible (Public Domain) · 본문 라이선스: CC BY-NC-ND 4.0</span>
+      <span class="lang-en">Source: Berean Standard Bible (Public Domain) · Text License: CC BY-NC-ND 4.0</span>
       <span>
-        <a href="./index.html">성경 읽기</a> ·
-        <a href="https://github.com/FromJeju/bible_bsb2skv" target="_blank" rel="noopener">GitHub 저장소</a>
+        <a href="./index.html"><span class="lang-ko">성경 읽기</span><span class="lang-en">Read Bible</span></a> ·
+        <a href="https://github.com/FromJeju/bible_bsb2skv" target="_blank" rel="noopener"><span class="lang-ko">GitHub 저장소</span><span class="lang-en">GitHub Repo</span></a>
       </span>
     </footer>
   </main>
 
   <script>
     const themes = ['light', 'sepia', 'dark'];
-    const themeLabels = { light: '☀️ 밝게', sepia: '📜 세피아', dark: '🌙 어둡게' };
+    const themeLabelsKo = { light: '☀️ 밝게', sepia: '📜 세피아', dark: '🌙 어둡게' };
+    const themeLabelsEn = { light: '☀️ Light', sepia: '📜 Sepia', dark: '🌙 Dark' };
     let themeIdx = Math.max(0, themes.indexOf(localStorage.getItem('skv_theme') || 'light'));
+
+    const params = new URLSearchParams(location.search);
+    let currentLang = params.get('lang') === 'en' ? 'en' : (params.get('lang') === 'ko' ? 'ko' : (localStorage.getItem('skv_lang') || 'ko'));
 
     function applyTheme() {
       const t = themes[themeIdx];
       document.documentElement.setAttribute('data-theme', t);
-      document.getElementById('themeBtn').textContent = themeLabels[t];
+      const labels = currentLang === 'en' ? themeLabelsEn : themeLabelsKo;
+      document.getElementById('themeBtn').textContent = labels[t];
       localStorage.setItem('skv_theme', t);
     }
+
+    function applyLang() {
+      document.documentElement.setAttribute('lang', currentLang);
+      document.body.setAttribute('data-lang-view', currentLang);
+      document.title = currentLang === 'en'
+        ? 'About — Saegim Korean Version (SKV)'
+        : '소개 — 새김역 성경 (SKV) | Saegim Korean Version';
+      document.getElementById('langBtn').textContent = currentLang === 'en' ? '🌐 한국어' : '🌐 English';
+      localStorage.setItem('skv_lang', currentLang);
+      applyTheme();
+    }
+
+    document.getElementById('langBtn').onclick = () => {
+      currentLang = currentLang === 'ko' ? 'en' : 'ko';
+      const url = new URL(location.href);
+      url.searchParams.set('lang', currentLang);
+      history.replaceState(null, '', url.toString());
+      applyLang();
+    };
 
     document.getElementById('themeBtn').onclick = () => {
       themeIdx = (themeIdx + 1) % themes.length;
       applyTheme();
     };
-    applyTheme();
+
+    applyLang();
   </script>
 </body>
 </html>
