@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>소개 — 새김역 성경 (SKV) | Saegim Korean Version</title>
+  <meta name="description" content="새김역 성경(SKV, Saegim Korean Version)의 번역 원칙, BSB 원문 출처, 66권 완역 현황 및 라이선스 안내 페이지입니다." />
+  <meta name="keywords" content="새김역 성경, SKV, Saegim Korean Version, Standard Korean Version, Steady Korean Version, 성경 번역, BSB, Berean Standard Bible" />
+  <meta name="author" content="새김역 성경 (SKV) Contributors" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2563eb" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="새김역 성경 (SKV)" />
+  <meta property="og:title" content="소개 — 새김역 성경 (SKV)" />
+  <meta property="og:description" content="Berean Standard Bible(BSB) 기반 독자 한국어 번역 성경 66권의 원칙과 라이선스를 안내합니다." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="소개 — 새김역 성경 (SKV)" />
+  <meta name="twitter:description" content="Berean Standard Bible(BSB) 기반 독자 한국어 번역 성경 66권의 원칙과 라이선스를 안내합니다." />
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --heading-color: #0f172a;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+    }
+
+    [data-theme="sepia"] {
+      --bg: #f4ecd8;
+      --surface: #fbf6ea;
+      --surface-2: #ede2c8;
+      --text: #3d3124;
+      --text-muted: #7a6855;
+      --border: #dfd1b4;
+      --accent: #9a5b13;
+      --accent-soft: #f5e6cf;
+      --heading-color: #2b2116;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #334155;
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --border: #334155;
+      --accent: #60a5fa;
+      --accent-soft: #1e3a5f;
+      --heading-color: #f8fafc;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      padding: 0.65rem 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--heading-color);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .brand-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.15rem 0.45rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin-left: auto;
+      flex-wrap: wrap;
+    }
+
+    .ctrl-btn {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 0.38rem 0.68rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .promo-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      background: var(--accent);
+      color: #fff;
+      border: 1px solid var(--accent);
+      border-radius: 8px;
+      padding: 0.38rem 0.72rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 2.2rem clamp(1rem, 4vw, 2rem) 4rem;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.8rem 1.6rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: var(--heading-color);
+    }
+
+    .hero-sub {
+      margin: 0 0 1rem;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .pill {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.45rem 1.5rem;
+      margin-bottom: 1.2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .card h2 {
+      margin: 0 0 0.8rem;
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--heading-color);
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .card ul {
+      margin: 0;
+      padding-left: 1.25rem;
+    }
+
+    .card li + li {
+      margin-top: 0.5rem;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+    }
+
+    .stat-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem;
+      text-align: center;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .stat-val {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--heading-color);
+    }
+
+    .stat-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 0.15rem;
+    }
+
+    .promo-box {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent);
+      border-radius: 14px;
+      padding: 1.35rem 1.5rem;
+      margin-bottom: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .promo-box h2 {
+      margin: 0 0 0.25rem;
+      font-size: 1.1rem;
+      color: var(--heading-color);
+    }
+
+    .promo-box p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 0.6rem 1.05rem;
+      border-radius: 9px;
+      white-space: nowrap;
+    }
+
+    a { color: var(--accent); }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    footer a { text-decoration: none; }
+
+    @media (max-width: 640px) {
+      .stats-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./index.html">
+      <span>📖 새김역 성경</span>
+      <span class="brand-badge">SKV</span>
+    </a>
+
+    <div class="controls">
+      <a class="ctrl-btn" href="./index.html">📖 성경 읽기</a>
+      <a class="promo-cta" href="https://saegim.fromjeju.com" target="_blank" rel="noopener">⌨️ 성경 타자</a>
+      <button class="ctrl-btn" id="themeBtn" title="테마 전환">☀️ 밝게</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>새김역 성경 (SKV)</h1>
+      <p class="hero-sub">
+        <strong>Saegim Korean Version</strong> · 별칭: Standard Korean Version · Steady Korean Version
+      </p>
+      <div class="pill-row">
+        <span class="pill">✅ 66권 · 1,189장 · 31,086절 완역</span>
+        <span class="pill">📘 원문: BSB (Public Domain)</span>
+        <span class="pill">⚖️ 본문 CC BY-NC-ND 4.0 · 코드 MIT</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>✨ 번역 원칙과 특징</h2>
+      <ul>
+        <li><strong>독자 번역 (Clean-room Translation)</strong>: 기존 한국어 성경 번역본을 열람·참고·대조하지 않고, 퍼블릭 도메인 영문 원문인 <a href="https://berean.bible/" target="_blank" rel="noopener">Berean Standard Bible (BSB)</a>과 원어(Strong's / Interlinear) 정보만을 근거로 새롭게 번역했습니다.</li>
+        <li><strong>현대적이고 명료한 한국어</strong>: 고어체 종결어미(<code>~지어다</code>, <code>~하노라</code>, <code>~소서</code> 등)를 배제하고 중학생 수준에서도 자연스럽게 읽히는 현대 한국어 문체로 다듬었습니다.</li>
+        <li><strong>일관된 용어집과 고위험 구절 분석</strong>: 핵심 신학 용어 대조표(<code>glossary.csv</code>)를 기준으로 자동 검증을 수행하고, 기존 번역 기억의 영향을 받기 쉬운 구절(<code>HR001</code>–<code>HR016</code>)은 별도 구조 분석을 거쳐 번역했습니다.</li>
+        <li><strong>원문 출처 및 명칭 준수</strong>: BSB 원저작자의 <a href="https://berean.bible/terms.htm" target="_blank" rel="noopener">이용 약관</a>에 따라 파생 번역본 제목에는 공식 <code>Berean</code> 명칭을 사용하지 않습니다.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>📊 완역 현황</h2>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-label">📜 구약 성경 (GEN–MAL)</div>
+          <div class="stat-val">39권</div>
+          <div class="stat-sub">929장 · 23,145절</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">✝️ 신약 성경 (MAT–REV)</div>
+          <div class="stat-val">27권</div>
+          <div class="stat-sub">260장 · 7,941절</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">📖 전체 합계</div>
+          <div class="stat-val">66권 완역</div>
+          <div class="stat-sub">1,189장 · 31,086절</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-box">
+      <div>
+        <h2>⌨️ 새김 성경 타자 체험</h2>
+        <p>읽기만 하지 말고 새김역 성경 본문을 한 절씩 직접 타이핑하며 말씀을 마음에 새겨 보세요.</p>
+      </div>
+      <a class="btn-primary" href="https://saegim.fromjeju.com" target="_blank" rel="noopener">성경 타자 바로가기 →</a>
+    </section>
+
+    <section class="card">
+      <h2>⚖️ 오픈 데이터 및 라이선스</h2>
+      <ul>
+        <li><strong>성경 번역 본문 및 데이터</strong> (<code>output/</code>, <code>analysis/</code>, <code>glossary.csv</code> 등): <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ko" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> (저작자표시 · 비영리 · 변경금지)</li>
+        <li><strong>파싱·변환·검증 소스 코드 및 웹페이지</strong> (<code>scripts/</code> 등): <a href="https://opensource.org/license/mit" target="_blank" rel="noopener">MIT License</a></li>
+        <li><strong>원문 데이터</strong>: 전체 66권 JSON 및 XML 파일은 <a href="https://github.com/FromJeju/bible_bsb2skv" target="_blank" rel="noopener">GitHub 저장소</a>에서 확인하실 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>원문: Berean Standard Bible (Public Domain) · 본문 라이선스: CC BY-NC-ND 4.0</span>
+      <span>
+        <a href="./index.html">성경 읽기</a> ·
+        <a href="https://github.com/FromJeju/bible_bsb2skv" target="_blank" rel="noopener">GitHub 저장소</a>
+      </span>
+    </footer>
+  </main>
+
+  <script>
+    const themes = ['light', 'sepia', 'dark'];
+    const themeLabels = { light: '☀️ 밝게', sepia: '📜 세피아', dark: '🌙 어둡게' };
+    let themeIdx = Math.max(0, themes.indexOf(localStorage.getItem('skv_theme') || 'light'));
+
+    function applyTheme() {
+      const t = themes[themeIdx];
+      document.documentElement.setAttribute('data-theme', t);
+      document.getElementById('themeBtn').textContent = themeLabels[t];
+      localStorage.setItem('skv_theme', t);
+    }
+
+    document.getElementById('themeBtn').onclick = () => {
+      themeIdx = (themeIdx + 1) % themes.length;
+      applyTheme();
+    };
+    applyTheme();
+  </script>
+</body>
+</html>
