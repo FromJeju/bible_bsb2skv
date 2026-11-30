@@ -562,3 +562,7 @@
 ### 2026-12-01: 시편 34:8 현대어·문맥 교정 및 통합 재빌드
 - 대상: `PSA 34:8` (`주님께서 얼마나 선하신지 직접 경험해 보아라.\n그분을 피난처로 삼는 사람은 복이 있다!`)
 - 검증 및 산출물: `python3 scripts/build_and_validate.py --all --combined` 통과 (`output/json/`, `output/xml/` 재빌드 완료)
+
+### 2026-12-01: 시편(PSA) 150편 집중 교정(잔여 주→주님, 당신 정리, ~오니 현대화) 및 통합 재빌드
+- 대상: `work/skv/19_PSA.json` (`주`→`주님` 537절, 45편 제외 `당신` 정리 25절, `~오니`→`~니` 13절)
+- 검증 및 산출물: `python3 scripts/build_and_validate.py --all --combined` 통과 (`output/json/`, `output/xml/` 재빌드 완료)
