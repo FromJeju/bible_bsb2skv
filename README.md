@@ -46,7 +46,7 @@
 | :--- | :--- | :--- |
 | 🟨 **통합 JSON** | [`output/json/skv_bible.json`](./output/json/skv_bible.json) | 전체 66권 통합 JSON 데이터 |
 | 🟦 **통합 XML** | [`output/xml/skv_bible.xml`](./output/xml/skv_bible.xml) | 전체 66권 통합 XML 데이터 |
-| 📂 **권별 파일** | [`output/json/`](./output/json/) · [`output/xml/`](./output/xml/) | `01_GEN` ~ `66_REV` 권별 파일 |
+| 📂 **권별 파일** | [`output/json/`](./output/json/) · [`output/xml/`](./output/xml/) · [`output/usx/`](./output/usx/) | `01_GEN` ~ `66_REV` 권별 파일 (JSON · XML · USX 3.0) |
 
 ### 🛠️ 빌드 및 검증 실행
 
@@ -92,7 +92,8 @@ bible_bsb2skv/
 │   └── skv/                  # 권별 SKV 번역 작업본 JSON (66권)
 └── 📦 output/
     ├── json/                 # 권별 JSON + 통합 skv_bible.json
-    └── xml/                  # 권별 XML + 통합 skv_bible.xml
+    ├── xml/                  # 권별 XML + 통합 skv_bible.xml
+    └── usx/                  # 권별 USX 3.0 (*.usx, 66권)
 ```
 
 ---

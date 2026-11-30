@@ -17,6 +17,7 @@ WORK_BSB_DIR = ROOT / "work" / "bsb"
 WORK_SKV_DIR = ROOT / "work" / "skv"
 OUT_JSON_DIR = ROOT / "output" / "json"
 OUT_XML_DIR = ROOT / "output" / "xml"
+OUT_USX_DIR = ROOT / "output" / "usx"
 GLOSSARY_CSV = ROOT / "glossary.csv"
 
 ARCHAIC_PATTERNS = [
@@ -218,9 +219,86 @@ def write_pretty_xml(root_el: ET.Element, out_path: Path) -> None:
     ET.parse(out_path)
 
 
+def append_verse_notes(parent_el: ET.Element, ch_num: int, v_num: int, footnotes: list[str]) -> None:
+    for fn in footnotes:
+        note_el = ET.SubElement(parent_el, "note", {"caller": "+", "style": "f"})
+        fr_el = ET.SubElement(note_el, "char", {"style": "fr", "closed": "false"})
+        fr_el.text = f"{ch_num}:{v_num} "
+        ft_el = ET.SubElement(note_el, "char", {"style": "ft", "closed": "false"})
+        ft_el.text = fn
+
+
+def book_to_usx_element(book_obj: dict) -> ET.Element:
+    book_id = book_obj["id"]
+    name = book_obj["name"]
+    usx_el = ET.Element("usx", {"version": "3.0"})
+
+    id_el = ET.SubElement(usx_el, "book", {"code": book_id, "style": "id"})
+    id_el.text = "새김역 성경 (SKV) — Saegim Korean Version (BSB 기반 독자 한국어 번역, CC BY-NC-ND 4.0)"
+
+    for style, val in [("ide", "UTF-8"), ("h", name), ("toc1", name), ("toc2", name), ("toc3", book_id), ("mt1", name)]:
+        p_el = ET.SubElement(usx_el, "para", {"style": style})
+        p_el.text = val
+
+    for ch in book_obj["chapters"]:
+        ch_num = ch["chapter"]
+        ch_sid = f"{book_id} {ch_num}"
+        ET.SubElement(usx_el, "chapter", {"number": str(ch_num), "style": "c", "sid": ch_sid})
+
+        prose_para = None
+        for v in ch["verses"]:
+            v_num = v["verse"]
+            v_sid = f"{book_id} {ch_num}:{v_num}"
+            if "heading" in v:
+                prose_para = None
+                h_el = ET.SubElement(usx_el, "para", {"style": "s1"})
+                h_el.text = v["heading"]
+
+            lines = [ln for ln in v["text"].split("\n") if ln.strip()]
+            footnotes = v.get("footnotes", [])
+
+            if len(lines) > 1:
+                prose_para = None
+                for idx, line in enumerate(lines):
+                    q_el = ET.SubElement(usx_el, "para", {"style": "q1"})
+                    if idx == 0:
+                        v_start = ET.SubElement(q_el, "verse", {"number": str(v_num), "style": "v", "sid": v_sid})
+                        v_start.tail = line
+                    else:
+                        q_el.text = line
+                    if idx == len(lines) - 1:
+                        if footnotes:
+                            append_verse_notes(q_el, ch_num, v_num, footnotes)
+                        ET.SubElement(q_el, "verse", {"eid": v_sid})
+            else:
+                if prose_para is None:
+                    prose_para = ET.SubElement(usx_el, "para", {"style": "p"})
+                v_start = ET.SubElement(prose_para, "verse", {"number": str(v_num), "style": "v", "sid": v_sid})
+                v_start.tail = lines[0] if lines else v["text"]
+                if footnotes:
+                    append_verse_notes(prose_para, ch_num, v_num, footnotes)
+                v_end = ET.SubElement(prose_para, "verse", {"eid": v_sid})
+                v_end.tail = " "
+
+        ET.SubElement(usx_el, "chapter", {"eid": ch_sid})
+
+    return usx_el
+
+
+def write_usx(usx_el: ET.Element, out_path: Path) -> None:
+    xml_bytes = ET.tostring(usx_el, encoding="utf-8")
+    text = xml_bytes.decode("utf-8")
+    text = text.replace("><book ", ">\n  <book ").replace("></book><", "></book>\n  <")
+    text = re.sub(r"(</(?:book|para)>|/>)(<(?:para|chapter) )", r"\1\n  \2", text)
+    text = text.replace("</usx>", "\n</usx>\n")
+    out_path.write_text('<?xml version="1.0" encoding="utf-8"?>\n' + text, encoding="utf-8")
+    ET.parse(out_path)
+
+
 def build_outputs(books_clean: list[dict], version: str, write_combined: bool) -> None:
     OUT_JSON_DIR.mkdir(parents=True, exist_ok=True)
     OUT_XML_DIR.mkdir(parents=True, exist_ok=True)
+    OUT_USX_DIR.mkdir(parents=True, exist_ok=True)
 
     meta = {
         "id": "skv",
@@ -240,6 +318,9 @@ def build_outputs(books_clean: list[dict], version: str, write_combined: bool) -
         bible_el = ET.Element("bible", meta)
         bible_el.append(book_to_xml_element(b))
         write_pretty_xml(bible_el, OUT_XML_DIR / f"{prefix}.xml")
+
+        usx_el = book_to_usx_element(b)
+        write_usx(usx_el, OUT_USX_DIR / f"{prefix}.usx")
 
     if write_combined and books_clean:
         combined_json = {"metadata": meta, "books": books_clean}
@@ -315,7 +396,7 @@ def main():
 
     books_clean.sort(key=lambda x: x["order"])
     build_outputs(books_clean, version=args.version, write_combined=args.combined)
-    print(f"Validated and built {len(books_clean)} book(s) -> output/json/ and output/xml/")
+    print(f"Validated and built {len(books_clean)} book(s) -> output/json/, output/xml/, and output/usx/")
 
 
 if __name__ == "__main__":

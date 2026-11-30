@@ -46,7 +46,7 @@ Full 66-book combined files and per-book files are built under `output/` in **JS
 | :--- | :--- | :--- |
 | 🟨 **Combined JSON** | [`output/json/skv_bible.json`](./output/json/skv_bible.json) | Complete 66-book JSON corpus |
 | 🟦 **Combined XML** | [`output/xml/skv_bible.xml`](./output/xml/skv_bible.xml) | Complete 66-book XML corpus |
-| 📂 **Per-Book Files** | [`output/json/`](./output/json/) · [`output/xml/`](./output/xml/) | Individual book files (`01_GEN` – `66_REV`) |
+| 📂 **Per-Book Files** | [`output/json/`](./output/json/) · [`output/xml/`](./output/xml/) · [`output/usx/`](./output/usx/) | Individual book files (`01_GEN` – `66_REV` in JSON, XML, USX 3.0) |
 
 ### 🛠️ Build & Validation
 
@@ -93,8 +93,8 @@ bible_bsb2skv/
 │   └── skv/                  # Per-book SKV translation working JSON (66 books)
 └── 📦 output/
     ├── json/                 # Per-book JSON + combined skv_bible.json
-    └── xml/                  # Per-book XML + combined skv_bible.xml
-```
+    ├── xml/                  # Per-book XML + combined skv_bible.xml
+    └── usx/                  # Per-book USX 3.0 (*.usx, 66 books)
 
 ---
 

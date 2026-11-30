@@ -570,3 +570,8 @@
 ### 2026-12-01: 시편(PSA) 잔여 6곳 최종 다듬기 및 통합 재빌드
 - 대상: `PSA 113:8` (`당신 백성` → `그분 백성`), `PSA 10:14, 25:17, 25:21, 33:22, 119:28` (`~오니` → `~니`)
 - 검증 및 산출물: `python3 scripts/build_and_validate.py --all --combined` 통과 (`output/json/`, `output/xml/` 재빌드 완료)
+
+### 2026-12-01: 시편 2곳(9:14, 145:18) 다듬기 및 USX 3.0 출력 지원 추가
+- **시편 수정**: `PSA 9:14` (`딸 시온의` → `시온 성읍의`), `PSA 145:18` (`주는 주님을` → `주님께서는 주님을`)
+- **USX 3.0 지원**: `scripts/build_and_validate.py`에 USX 3.0 빌더 추가 및 전체 66권 `output/usx/*.usx` 생성·XML 검증 완료
+- **문서 업데이트**: `README.md`, `README.en.md` 산출물 안내에 `output/usx/` 반영
