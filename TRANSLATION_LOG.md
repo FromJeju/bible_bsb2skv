@@ -558,3 +558,7 @@
 ### 2026-11-29: 사무엘하 7:22·누가복음 23:42 최종 2곳 다듬기 및 통합 재빌드
 - 대상: `2SA 7:22` (`주와` / `주 외에는` → `주님과` / `주님 외에는`), `LUK 23:42` (`당신의 나라` → `주님의 나라`)
 - 검증 및 산출물: `python3 scripts/build_and_validate.py --all --combined` 통과 (`output/json/`, `output/xml/` 재빌드 완료)
+
+### 2026-12-01: 시편 34:8 현대어·문맥 교정 및 통합 재빌드
+- 대상: `PSA 34:8` (`주님께서 얼마나 선하신지 직접 경험해 보아라.\n그분을 피난처로 삼는 사람은 복이 있다!`)
+- 검증 및 산출물: `python3 scripts/build_and_validate.py --all --combined` 통과 (`output/json/`, `output/xml/` 재빌드 완료)
