@@ -566,3 +566,7 @@
 ### 2026-12-01: 시편(PSA) 150편 집중 교정(잔여 주→주님, 당신 정리, ~오니 현대화) 및 통합 재빌드
 - 대상: `work/skv/19_PSA.json` (`주`→`주님` 537절, 45편 제외 `당신` 정리 25절, `~오니`→`~니` 13절)
 - 검증 및 산출물: `python3 scripts/build_and_validate.py --all --combined` 통과 (`output/json/`, `output/xml/` 재빌드 완료)
+
+### 2026-12-01: 시편(PSA) 잔여 6곳 최종 다듬기 및 통합 재빌드
+- 대상: `PSA 113:8` (`당신 백성` → `그분 백성`), `PSA 10:14, 25:17, 25:21, 33:22, 119:28` (`~오니` → `~니`)
+- 검증 및 산출물: `python3 scripts/build_and_validate.py --all --combined` 통과 (`output/json/`, `output/xml/` 재빌드 완료)
