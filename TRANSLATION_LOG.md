@@ -727,3 +727,6 @@
 ### 2026-12-04: 시편 90편 미세 교정(5절) 및 전체 통합 재빌드
 - **대상 (`work/skv/19_PSA.json` 90편)**: `90:3`(`죽을 운명인 사람들아`), `90:4`(`밤의 짧은 한 때`), `90:10`(`칠십 년`·`팔십 년`), `90:12`(`우리의 날을 헤아리는 법`), `90:17` 각주 둥근 따옴표(`‘아름다움이’`) 반영
 - **검증 및 산출물**: `python3 scripts/build_and_validate.py --all --combined` 통과 (`output/json/`, `output/xml/`, `output/usx/` 재빌드 완료)
+### 2026-12-04: 시편 90:12 직관적 표현 교정 및 전체 통합 재빌드
+- **대상 (`work/skv/19_PSA.json` 90:12)**: `그러니 우리가 살아갈 날이 얼마나 짧은지 깨닫게 하셔서\n지혜로운 마음을 얻게 해 주십시오.`
+- **검증 및 산출물**: `python3 scripts/build_and_validate.py --all --combined` 통과 (`output/json/`, `output/xml/`, `output/usx/` 재빌드 완료)
